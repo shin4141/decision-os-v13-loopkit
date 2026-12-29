@@ -1,0 +1,41 @@
+{
+  "scope": "studio",
+  "goal": "Hand over a checked event notice with one clear decision left.",
+  "tasks": [
+    {
+      "id": "schedule",
+      "priority": 1,
+      "steps": [
+        {"id": "confirm", "kind": "local", "action": "Check the time against the confirmed schedule."}
+      ]
+    },
+    {
+      "id": "notice",
+      "priority": 2,
+      "steps": [
+        {"id": "draft", "kind": "local", "action": "Update the notice."},
+        {"id": "check", "kind": "local", "action": "Compare the revised seat count across both copies.", "tags": ["revision"]},
+        {"id": "send", "kind": "external", "action": "Send the notice."}
+      ]
+    }
+  ],
+  "history": [
+    {
+      "scope": "studio", "task": "schedule", "step": "confirm", "version": 1,
+      "state": "waiting", "evidence": "The booking has no start time.",
+      "recheck": "A revised booking specifies the start time."
+    },
+    {
+      "scope": "studio", "task": "notice", "step": "draft", "version": 1,
+      "state": "done", "evidence": "Notice B lists 16 seats after the room change."
+    }
+  ],
+  "lessons": [
+    {
+      "scope": "*", "id": "compare-revision", "version": 1, "when": ["revision"],
+      "source": "Synthetic exercise A, review response 2",
+      "apply": "Show the changed item and its reason next to one another.",
+      "limit": "Do not infer a reason if the source omits it."
+    }
+  ]
+}

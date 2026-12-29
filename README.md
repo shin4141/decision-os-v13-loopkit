@@ -17,6 +17,21 @@ Use it with your own purpose and rules. The author's public knowledge can stay
 available as reference, but the author's goals, current work, permissions, and
 publication authority do not become yours.
 
+**Would your next coding agent ask the same question twice?**
+
+You chose to keep CSV because two clients still use it. In this example,
+the next job reuses your answer. When the recorded count drops to zero, LoopKit
+flags the question again. Neither decision authorizes a code change.
+
+[See the example](examples/ask_once.py) or run it from a local clone with
+Python 3.10+. It uses fictional records and makes no changes.
+
+```sh
+python3 -IB examples/ask_once.py
+```
+
+[Try it with a local work queue](docs/next_action.md).
+
 <a id="beyond-first-contact--optional-and-deeper-surfaces"></a>
 <a id="full-experience--start-your-personal-hub-locally"></a>
 <a id="-full-experience--start-your-personal-hub-locally"></a>

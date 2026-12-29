@@ -146,3 +146,6 @@ The synthetic worked example is
 [`examples/personal_hub_roundtrip_v0_1/`](../examples/personal_hub_roundtrip_v0_1/).
 It does not establish third-party usability, token or model-usage reduction,
 real workflow benefit, repeated reliability, or star growth.
+
+For an optional read-only example of selecting an unfinished step from a
+local record, see [Pick up one unfinished step](next_action.md).
