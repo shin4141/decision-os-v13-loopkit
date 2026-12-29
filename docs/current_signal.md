@@ -1,3 +1,61 @@
+# Current Signal — Next action and owner review
+
+```text
+Canonical Reconstruction Base:
+1f6ddddc96153da35cf7dba30ad3b4bc35cc9f8a
+
+Current Canonical Main:
+The fetched origin/main descendant of the reconstruction base that contains this exact pair and the reviewed selector, examples, documentation and tests.
+
+Current Layer:
+V13 — resume one local step and decide when to ask the owner again.
+
+V12 State:
+PASS — the local selector, owner review and fictional handoff example are implemented and verified. Public admission requires the checks below.
+
+Completed Work:
+Added next-action, scoped review records, two example queues, a runnable CSV example, tests and a README entry before hub setup.
+
+Canonical Current Capability:
+A caller can supply a local queue and previous observations, see one eligible step and at most one question, and reuse a matching preference. The caller supplies and stores the records. No question is sent and no execution permission is issued.
+
+Current Restart Point:
+This paired block and AGENTS.md, then README.md, docs/next_action.md and validation/ask_once.md. Use examples/ask_once.py for the fictional replay only.
+
+Active Branch:
+codex/ask-once-preview through publication and verification. No continuing branch assignment after admission.
+
+Current Gate:
+HOLD — no new loop after this bounded publication. Keep live actions and private records outside the demo.
+
+Completion Line:
+The reviewed paths and identical first blocks are present on fetched origin/main, the base is an ancestor, relevant regressions pass, and a fresh main checkout reproduces the README example.
+
+Missing Closure:
+Before admission, verify merge, paired state, ancestry, published links and a fresh checkout. After admission, none for this change. Third-party adoption and time savings remain unmeasured.
+
+Next Authorized Action:
+After the publication checks, None. Stop. Further work requires a separate scope.
+
+Not Authorized:
+No live operations, owner data publication, additional sharing, automatic approvals or new release tag.
+
+Decision Owner:
+Shin
+
+Admission Joint:
+CANDIDATE / NOT CURRENT on the feature branch. Admit only after checking the reviewed tree, this exact pair and base ancestry on fetched origin/main.
+
+Admission Evidence:
+Owner-approved publication of the generic selector, demo and README. See validation/ask_once.md and the pull request for the reviewed paths and test evidence.
+
+Remote Read-Back:
+Fetch origin/main, compare the reviewed files and paired first blocks, check base ancestry, run the focused checks and the read-only example from a clean checkout, and verify README links.
+
+Older Material Below:
+HISTORICAL ONLY — all earlier material is preserved below this block and grants no new authority.
+```
+
 # Current Signal — Personal-Hub First-View Admission Candidate
 
 This first block is a candidate until the admission joint passes.

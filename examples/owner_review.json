@@ -1,0 +1,41 @@
+{
+  "scope": "studio",
+  "goal": "Choose the format of a private rehearsal before booking a room.",
+  "tasks": [
+    {
+      "id": "rehearsal",
+      "priority": 1,
+      "steps": [
+        {"id": "check", "kind": "local", "action": "Compare both room schedules."},
+        {
+          "id": "format", "kind": "external", "action": "Agree on the rehearsal format.",
+          "review": {
+            "kind": "preference",
+            "issue": "Space or feedback time",
+            "context": "June rehearsal, one room, no booking yet",
+            "evidence": "Both rooms are available. The larger room has a shorter slot.",
+            "question": "Is feedback time more important than including the entire group?",
+            "choices": [
+              {"label": "Feedback", "action": "Draft two small sessions.", "gain": "More time per person", "cost": "Two arrival times"},
+              {"label": "Attendance", "action": "Draft one large session.", "gain": "One arrival time", "cost": "Shorter feedback"}
+            ],
+            "recommend": "Feedback",
+            "why": "The draft schedule leaves no review time in the large room.",
+            "flip": "If only one arrival is feasible, use the larger room."
+          }
+        }
+      ]
+    },
+    {
+      "id": "access",
+      "priority": 2,
+      "steps": [
+        {"id": "confirm", "kind": "external", "action": "Check the access notice.",
+         "review": {"kind": "observation", "issue": "Opening time", "context": "June rehearsal", "evidence": "The published timetable lacks a start time."}}
+      ]
+    }
+  ],
+  "history": [
+    {"scope":"studio","task":"rehearsal","step":"check","version":1,"state":"done","evidence":"Both schedules compared."}
+  ]
+}

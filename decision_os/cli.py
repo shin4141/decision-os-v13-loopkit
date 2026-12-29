@@ -746,6 +746,19 @@ def main(
     output = sys.stdout if stdout is None else stdout
     error = sys.stderr if stderr is None else stderr
 
+    if arguments and arguments[0] == "next-action":
+        from .next_action import read_plan
+
+        try:
+            if len(arguments) != 2:
+                raise ValueError
+            payload = read_plan(Path(arguments[1]))
+        except (OSError, ValueError, RecursionError):
+            _write({"error": "invalid work queue", "usage": "decision-os next-action <queue.json>"}, output)
+            return EXIT_USAGE
+        _write(payload, output)
+        return 0
+
     if arguments and arguments[0] == "handoff-accept":
         return _run_handoff_acceptance(arguments, output, error)
 
